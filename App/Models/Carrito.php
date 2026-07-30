@@ -1,5 +1,5 @@
 <?php
-
+namespace App\Models;
 
 //CLASE
 class Carrito{

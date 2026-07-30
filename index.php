@@ -8,7 +8,7 @@
 <body>
     <section class="inicio" id="inicio">
         <h1>Tienda Alkemy</h1>
-        <p>Este es un proyecto para el cursado.</p>
+        <p>Este es el primer proyecto para el curso de PHP & Laravel.</p>
         <a class="btn-catalogo" href="App/Views/productos.php">Ver los productos</a>
     </section>
 </body>

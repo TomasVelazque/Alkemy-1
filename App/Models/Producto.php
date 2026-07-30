@@ -1,5 +1,7 @@
 <?php
 
+namespace App\Models;
+
 class Producto{
     // PROPIEDADES
     public string $nombre_producto;

@@ -1,6 +1,6 @@
 <?php 
-//IMPORTS
-require_once 'Rol.php';
+namespace App\Models;
+
 
 class Usuario{
     //ATRIBUTOS

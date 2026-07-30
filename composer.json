@@ -1,0 +1,17 @@
+{
+    "name": "usuario/alkemy",
+    "type": "project",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "App\\": "App/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Limit",
+            "email": "10klimite@gmail.com"
+        }
+    ],
+    "require": {}
+}

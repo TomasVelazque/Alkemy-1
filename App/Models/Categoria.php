@@ -1,5 +1,7 @@
 <?php
+namespace App\Models;
 
+//CLASE
 class Categoria{
 
     // PROPIEDADES
