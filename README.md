@@ -1,6 +1,6 @@
 # [TIENDA ONLINE]
 
-Proyecto realizado en PHP aplicando Programacion Orientada a Objetos y el patron de diseño MVC
+Proyecto realizado en PHP aplicando Programacion Orientada a Objetos y el patron de arquitectura MVC
 (Modelo-Vista-Controlador). 
 
 ## [FUNCIONALIDADES]
